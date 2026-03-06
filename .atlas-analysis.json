@@ -1,0 +1,203 @@
+{
+  "projectType": "saas",
+  "projectName": "Tresa Contafy",
+  "projectDescription": "Financial management SaaS for Mexican businesses with automated CFDI invoice processing, expense tracking, and SAT integration",
+  "theme": "almond",
+  "primaryColor": "#10b981",
+  "lightColor": "#34d399",
+  "darkColor": "#059669",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/authentication",
+              "features/profiles",
+              "features/invoices",
+              "features/expenses",
+              "features/payment-complements",
+              "features/metrics"
+            ]
+          },
+          {
+            "group": "Subscriptions & Billing",
+            "pages": [
+              "billing/plans-pricing",
+              "billing/subscription-management",
+              "billing/trial-period"
+            ]
+          },
+          {
+            "group": "SAT Integration",
+            "pages": [
+              "sat/catalog-search",
+              "sat/massive-download",
+              "sat/fiscal-validation"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/public-reports",
+              "advanced/plugins",
+              "advanced/discount-codes"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/register",
+              "api/auth/login",
+              "api/auth/google-auth",
+              "api/auth/refresh-token",
+              "api/auth/verify-email",
+              "api/auth/password-reset"
+            ]
+          },
+          {
+            "group": "Profiles",
+            "pages": [
+              "api/profiles/list-profiles",
+              "api/profiles/get-profile",
+              "api/profiles/create-profile",
+              "api/profiles/update-profile",
+              "api/profiles/delete-profile",
+              "api/profiles/switch-profile"
+            ]
+          },
+          {
+            "group": "Invoices",
+            "pages": [
+              "api/invoices/list-invoices",
+              "api/invoices/get-invoice",
+              "api/invoices/upload-xml",
+              "api/invoices/update-invoice",
+              "api/invoices/delete-invoice"
+            ]
+          },
+          {
+            "group": "Expenses",
+            "pages": [
+              "api/expenses/list-expenses",
+              "api/expenses/get-expense",
+              "api/expenses/upload-xml",
+              "api/expenses/update-expense",
+              "api/expenses/delete-expense"
+            ]
+          },
+          {
+            "group": "Subscriptions",
+            "pages": [
+              "api/subscriptions/get-subscription",
+              "api/subscriptions/create-checkout",
+              "api/subscriptions/manage-portal",
+              "api/subscriptions/list-plans"
+            ]
+          },
+          {
+            "group": "Metrics",
+            "pages": [
+              "api/metrics/financial-summary",
+              "api/metrics/period-comparison",
+              "api/metrics/export-reports"
+            ]
+          },
+          {
+            "group": "SAT",
+            "pages": [
+              "api/sat/search-catalog",
+              "api/sat/download-massive",
+              "api/sat/fiscal-regimes"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api/webhooks/stripe-events"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Deployment",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "deployment/environment-variables",
+              "deployment/database-setup",
+              "deployment/production-config"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "deployment/migrations",
+              "deployment/monitoring",
+              "deployment/security"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "JWT authentication with email verification",
+    "Multi-profile (RFC) management per user",
+    "Automated CFDI XML invoice and expense processing",
+    "Stripe subscription management with 4-tier plans",
+    "SAT fiscal catalog search with AI-powered suggestions",
+    "Payment complement matching for PPD invoices",
+    "Financial metrics and reporting with PDF/Excel export",
+    "Public shareable reports with token-based access",
+    "SAT massive download (FIEL/e.firma integration)",
+    "Rate limiting and security hardening"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/register",
+    "POST /api/auth/login",
+    "POST /api/auth/google",
+    "POST /api/auth/refresh",
+    "POST /api/auth/verify-email",
+    "POST /api/auth/forgot-password",
+    "POST /api/auth/reset-password",
+    "GET /api/auth/me",
+    "GET /api/profiles",
+    "POST /api/profiles",
+    "GET /api/profiles/:id",
+    "PUT /api/profiles/:id",
+    "DELETE /api/profiles/:id",
+    "GET /api/invoices",
+    "POST /api/invoices/upload",
+    "GET /api/invoices/:id",
+    "PUT /api/invoices/:id",
+    "DELETE /api/invoices/:id",
+    "GET /api/expenses",
+    "POST /api/expenses/upload",
+    "GET /api/subscription",
+    "POST /api/subscription/create-checkout",
+    "POST /api/subscription/create-portal-session",
+    "GET /api/subscription/plans",
+    "GET /api/metrics/summary",
+    "GET /api/sat/search",
+    "POST /api/sat-descarga/authorize",
+    "GET /api/public-reports/:token",
+    "POST /api/webhooks/stripe"
+  ]
+}
